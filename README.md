@@ -8,4 +8,4 @@ models for histopathology.
 **Stack**
 - **LLM systems:** RAG, hybrid search, reranking, LangChain, LangGraph, vLLM, NVIDIA Triton
 - **Backend & infra:** Python, FastAPI, Celery, SSE, Docker, Kubernetes, Qdrant, PostgreSQL
-- **ML:** PyTorch, scikit-learn, OpenCV · C/C++ (embedded avionics at ASELSAN)
+- **ML:** PyTorch, scikit-learn, OpenCV · C/C++
